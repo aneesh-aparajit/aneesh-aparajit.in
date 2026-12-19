@@ -1,326 +1,139 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-03T23:33:17.199Z",
-  "title": "Design System: Book Paper",
+  "generatedAt": "2026-12-19T12:37:25.834679+00:00",
+  "title": "Design System: Quiet Specimen",
   "extensions": {
     "colorMeta": {
-      "stock": {
+      "paper": {
         "role": "neutral",
-        "displayName": "Book Stock",
-        "canonical": "#f7f4ee",
-        "oklch": "oklch(96.8% 0.009 84.6)",
-        "tonalRamp": [
-          "oklch(15% 0.009 84.6)",
-          "oklch(26.4% 0.009 84.6)",
-          "oklch(37.9% 0.009 84.6)",
-          "oklch(49.3% 0.009 84.6)",
-          "oklch(60.7% 0.009 84.6)",
-          "oklch(72.1% 0.009 84.6)",
-          "oklch(83.6% 0.009 84.6)",
-          "oklch(95% 0.009 84.6)"
-        ]
+        "displayName": "Flat Paper",
+        "canonical": "#f5f5f2"
       },
-      "stock-deep": {
+      "paper-deep": {
         "role": "neutral",
-        "displayName": "Deep Stock",
-        "canonical": "#efebe3",
-        "oklch": "oklch(94.1% 0.012 84.6)",
-        "tonalRamp": [
-          "oklch(15% 0.012 84.6)",
-          "oklch(26.4% 0.012 84.6)",
-          "oklch(37.9% 0.012 84.6)",
-          "oklch(49.3% 0.012 84.6)",
-          "oklch(60.7% 0.012 84.6)",
-          "oklch(72.1% 0.012 84.6)",
-          "oklch(83.6% 0.012 84.6)",
-          "oklch(95% 0.012 84.6)"
-        ]
+        "displayName": "Deep Paper",
+        "canonical": "#eaeae5"
       },
       "rule": {
         "role": "neutral",
-        "displayName": "Hairline Rule",
-        "canonical": "#d9d2c5",
-        "oklch": "oklch(86.6% 0.019 83.1)",
-        "tonalRamp": [
-          "oklch(15% 0.019 83.1)",
-          "oklch(26.4% 0.019 83.1)",
-          "oklch(37.9% 0.019 83.1)",
-          "oklch(49.3% 0.019 83.1)",
-          "oklch(60.7% 0.019 83.1)",
-          "oklch(72.1% 0.019 83.1)",
-          "oklch(83.6% 0.019 83.1)",
-          "oklch(95% 0.019 83.1)"
-        ]
+        "displayName": "Hairline",
+        "canonical": "#d4d4cc"
       },
       "rule-strong": {
         "role": "neutral",
-        "displayName": "Strong Rule",
-        "canonical": "#5c564c",
-        "oklch": "oklch(45.6% 0.018 80.6)",
-        "tonalRamp": [
-          "oklch(15% 0.018 80.6)",
-          "oklch(26.4% 0.018 80.6)",
-          "oklch(37.9% 0.018 80.6)",
-          "oklch(49.3% 0.018 80.6)",
-          "oklch(60.7% 0.018 80.6)",
-          "oklch(72.1% 0.018 80.6)",
-          "oklch(83.6% 0.018 80.6)",
-          "oklch(95% 0.018 80.6)"
-        ]
+        "displayName": "Strong Hairline",
+        "canonical": "#8c8c84"
       },
       "ink": {
         "role": "neutral",
         "displayName": "Ink",
-        "canonical": "#1b1a17",
-        "oklch": "oklch(21.8% 0.006 91.6)",
+        "canonical": "#111110",
         "tonalRamp": [
-          "oklch(15% 0.006 91.6)",
-          "oklch(26.4% 0.006 91.6)",
-          "oklch(37.9% 0.006 91.6)",
-          "oklch(49.3% 0.006 91.6)",
-          "oklch(60.7% 0.006 91.6)",
-          "oklch(72.1% 0.006 91.6)",
-          "oklch(83.6% 0.006 91.6)",
-          "oklch(95% 0.006 91.6)"
+          "#111110",
+          "#2a2a27",
+          "#3f3f3a",
+          "#55554f",
+          "#66665f",
+          "#8c8c84",
+          "#d4d4cc",
+          "#f5f5f2"
         ]
       },
       "ink-soft": {
         "role": "neutral",
         "displayName": "Soft Ink",
-        "canonical": "#3d3a34",
-        "oklch": "oklch(34.9% 0.011 84.6)",
-        "tonalRamp": [
-          "oklch(15% 0.011 84.6)",
-          "oklch(26.4% 0.011 84.6)",
-          "oklch(37.9% 0.011 84.6)",
-          "oklch(49.3% 0.011 84.6)",
-          "oklch(60.7% 0.011 84.6)",
-          "oklch(72.1% 0.011 84.6)",
-          "oklch(83.6% 0.011 84.6)",
-          "oklch(95% 0.011 84.6)"
-        ]
+        "canonical": "#3f3f3a"
       },
       "ink-faint": {
         "role": "neutral",
         "displayName": "Faint Ink",
-        "canonical": "#6a655b",
-        "oklch": "oklch(50.8% 0.017 84.6)",
-        "tonalRamp": [
-          "oklch(15% 0.017 84.6)",
-          "oklch(26.4% 0.017 84.6)",
-          "oklch(37.9% 0.017 84.6)",
-          "oklch(49.3% 0.017 84.6)",
-          "oklch(60.7% 0.017 84.6)",
-          "oklch(72.1% 0.017 84.6)",
-          "oklch(83.6% 0.017 84.6)",
-          "oklch(95% 0.017 84.6)"
-        ]
+        "canonical": "#66665f"
       },
-      "blue": {
+      "mark": {
         "role": "primary",
-        "displayName": "Link Blue",
-        "canonical": "#1d4ed8",
-        "oklch": "oklch(48.8% 0.217 264.4)",
+        "displayName": "Foundry Orange",
+        "canonical": "#e5451c",
         "tonalRamp": [
-          "oklch(15% 0.217 264.4)",
-          "oklch(26.4% 0.217 264.4)",
-          "oklch(37.9% 0.217 264.4)",
-          "oklch(49.3% 0.217 264.4)",
-          "oklch(60.7% 0.217 264.4)",
-          "oklch(72.1% 0.217 264.4)",
-          "oklch(83.6% 0.217 264.4)",
-          "oklch(95% 0.217 264.4)"
+          "#3d1206",
+          "#6e2009",
+          "#9a2d0d",
+          "#b5360f",
+          "#e5451c",
+          "#ff6a3d",
+          "#ff8b65",
+          "#ffd9cc"
         ]
       },
-      "blue-wash": {
+      "mark-ink": {
         "role": "primary",
-        "displayName": "Current Wash",
-        "canonical": "#e9e5dc",
-        "oklch": "oklch(92.3% 0.013 86.8)",
-        "tonalRamp": [
-          "oklch(15% 0.013 86.8)",
-          "oklch(26.4% 0.013 86.8)",
-          "oklch(37.9% 0.013 86.8)",
-          "oklch(49.3% 0.013 86.8)",
-          "oklch(60.7% 0.013 86.8)",
-          "oklch(72.1% 0.013 86.8)",
-          "oklch(83.6% 0.013 86.8)",
-          "oklch(95% 0.013 86.8)"
-        ]
-      },
-      "lamp-stock": {
-        "role": "neutral",
-        "displayName": "Lamp Stock",
-        "canonical": "#161513",
-        "oklch": "oklch(19.6% 0.004 84.6)",
-        "tonalRamp": [
-          "oklch(15% 0.004 84.6)",
-          "oklch(26.4% 0.004 84.6)",
-          "oklch(37.9% 0.004 84.6)",
-          "oklch(49.3% 0.004 84.6)",
-          "oklch(60.7% 0.004 84.6)",
-          "oklch(72.1% 0.004 84.6)",
-          "oklch(83.6% 0.004 84.6)",
-          "oklch(95% 0.004 84.6)"
-        ]
-      },
-      "lamp-stock-deep": {
-        "role": "neutral",
-        "displayName": "Lamp Deep Stock",
-        "canonical": "#1e1d1a",
-        "oklch": "oklch(23.1% 0.006 91.6)",
-        "tonalRamp": [
-          "oklch(15% 0.006 91.6)",
-          "oklch(26.4% 0.006 91.6)",
-          "oklch(37.9% 0.006 91.6)",
-          "oklch(49.3% 0.006 91.6)",
-          "oklch(60.7% 0.006 91.6)",
-          "oklch(72.1% 0.006 91.6)",
-          "oklch(83.6% 0.006 91.6)",
-          "oklch(95% 0.006 91.6)"
-        ]
-      },
-      "lamp-rule": {
-        "role": "neutral",
-        "displayName": "Lamp Hairline Rule",
-        "canonical": "#34312c",
-        "oklch": "oklch(31.5% 0.01 80.7)",
-        "tonalRamp": [
-          "oklch(15% 0.01 80.7)",
-          "oklch(26.4% 0.01 80.7)",
-          "oklch(37.9% 0.01 80.7)",
-          "oklch(49.3% 0.01 80.7)",
-          "oklch(60.7% 0.01 80.7)",
-          "oklch(72.1% 0.01 80.7)",
-          "oklch(83.6% 0.01 80.7)",
-          "oklch(95% 0.01 80.7)"
-        ]
-      },
-      "lamp-rule-strong": {
-        "role": "neutral",
-        "displayName": "Lamp Strong Rule",
-        "canonical": "#8a8376",
-        "oklch": "oklch(61.2% 0.021 83.0)",
-        "tonalRamp": [
-          "oklch(15% 0.021 83.0)",
-          "oklch(26.4% 0.021 83.0)",
-          "oklch(37.9% 0.021 83.0)",
-          "oklch(49.3% 0.021 83.0)",
-          "oklch(60.7% 0.021 83.0)",
-          "oklch(72.1% 0.021 83.0)",
-          "oklch(83.6% 0.021 83.0)",
-          "oklch(95% 0.021 83.0)"
-        ]
-      },
-      "lamp-ink": {
-        "role": "neutral",
-        "displayName": "Lamp Ink",
-        "canonical": "#ece8e1",
-        "oklch": "oklch(93.2% 0.01 81.8)",
-        "tonalRamp": [
-          "oklch(15% 0.01 81.8)",
-          "oklch(26.4% 0.01 81.8)",
-          "oklch(37.9% 0.01 81.8)",
-          "oklch(49.3% 0.01 81.8)",
-          "oklch(60.7% 0.01 81.8)",
-          "oklch(72.1% 0.01 81.8)",
-          "oklch(83.6% 0.01 81.8)",
-          "oklch(95% 0.01 81.8)"
-        ]
-      },
-      "lamp-ink-soft": {
-        "role": "neutral",
-        "displayName": "Lamp Soft Ink",
-        "canonical": "#cbc6bc",
-        "oklch": "oklch(82.8% 0.015 84.6)",
-        "tonalRamp": [
-          "oklch(15% 0.015 84.6)",
-          "oklch(26.4% 0.015 84.6)",
-          "oklch(37.9% 0.015 84.6)",
-          "oklch(49.3% 0.015 84.6)",
-          "oklch(60.7% 0.015 84.6)",
-          "oklch(72.1% 0.015 84.6)",
-          "oklch(83.6% 0.015 84.6)",
-          "oklch(95% 0.015 84.6)"
-        ]
-      },
-      "lamp-ink-faint": {
-        "role": "neutral",
-        "displayName": "Lamp Faint Ink",
-        "canonical": "#9b958a",
-        "oklch": "oklch(67.2% 0.017 82.8)",
-        "tonalRamp": [
-          "oklch(15% 0.017 82.8)",
-          "oklch(26.4% 0.017 82.8)",
-          "oklch(37.9% 0.017 82.8)",
-          "oklch(49.3% 0.017 82.8)",
-          "oklch(60.7% 0.017 82.8)",
-          "oklch(72.1% 0.017 82.8)",
-          "oklch(83.6% 0.017 82.8)",
-          "oklch(95% 0.017 82.8)"
-        ]
-      },
-      "lamp-blue": {
-        "role": "primary",
-        "displayName": "Lamp Link Blue",
-        "canonical": "#8fb0f5",
-        "oklch": "oklch(75.9% 0.106 264.4)",
-        "tonalRamp": [
-          "oklch(15% 0.106 264.4)",
-          "oklch(26.4% 0.106 264.4)",
-          "oklch(37.9% 0.106 264.4)",
-          "oklch(49.3% 0.106 264.4)",
-          "oklch(60.7% 0.106 264.4)",
-          "oklch(72.1% 0.106 264.4)",
-          "oklch(83.6% 0.106 264.4)",
-          "oklch(95% 0.106 264.4)"
-        ]
-      },
-      "lamp-blue-wash": {
-        "role": "primary",
-        "displayName": "Lamp Current Wash",
-        "canonical": "#24221f",
-        "oklch": "oklch(25.3% 0.006 78.2)",
-        "tonalRamp": [
-          "oklch(15% 0.006 78.2)",
-          "oklch(26.4% 0.006 78.2)",
-          "oklch(37.9% 0.006 78.2)",
-          "oklch(49.3% 0.006 78.2)",
-          "oklch(60.7% 0.006 78.2)",
-          "oklch(72.1% 0.006 78.2)",
-          "oklch(83.6% 0.006 78.2)",
-          "oklch(95% 0.006 78.2)"
-        ]
+        "displayName": "Deep Foundry Orange",
+        "canonical": "#b5360f"
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Page and post titles only; 1.75rem on a 2.25rem line below 40rem."
+        "purpose": "The owner's name on the index, once."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "h2 inside post prose."
+        "purpose": "Page titles."
+      },
+      "headline-post": {
+        "displayName": "Headline, post",
+        "purpose": "Post and project titles."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "List-entry titles; prose h3 at 1.1875rem."
+        "purpose": "Project names in the sample list."
+      },
+      "title-sm": {
+        "displayName": "Title, small",
+        "purpose": "Organisations, awards and post titles in list entries."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Page introductions."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Interface text, ledes and descriptions."
+        "purpose": "Descriptions."
       },
       "body-prose": {
-        "displayName": "Body Prose",
-        "purpose": "Post bodies; 1.0625rem on phones."
+        "displayName": "Body, prose",
+        "purpose": "Post bodies."
       },
       "label": {
-        "displayName": "Label",
-        "purpose": "Uppercase condensed field names, section heads, footer and nav-cell labels."
+        "displayName": "Readout label",
+        "purpose": "Section heads, dates, status, stack, plate numbers."
       },
-      "mono": {
-        "displayName": "Mono",
-        "purpose": "Dates, sheet numbers, reading time and code, in tabular figures."
+      "code": {
+        "displayName": "Code",
+        "purpose": "Code blocks and inline code."
+      },
+      "headline-prose": {
+        "displayName": "Headline, prose",
+        "purpose": "Section headings inside a post."
+      },
+      "lede-index": {
+        "displayName": "Lede, index",
+        "purpose": "The index intro."
+      },
+      "body-sm": {
+        "displayName": "Body, small",
+        "purpose": "Readout values; post bodies on phones."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Plate captions, notes, back links."
+      },
+      "plate-text": {
+        "displayName": "Plate text",
+        "purpose": "Box titles inside plates."
+      },
+      "plate-label": {
+        "displayName": "Plate label",
+        "purpose": "Sublabels inside plates."
       }
     },
     "shadows": [],
@@ -328,157 +141,121 @@
       {
         "name": "ease-out",
         "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "The only easing; used for link underline colour and header-cell background."
-      },
-      {
-        "name": "duration-state",
-        "value": "160ms",
-        "purpose": "Colour and underline transitions. No other motion exists."
+        "purpose": "Underline colour (160ms) and weight (200ms) transitions; nothing else moves."
       }
     ],
     "breakpoints": [
       {
         "name": "phone",
-        "value": "max-width: 40rem",
-        "purpose": "Tighter column padding, stacked header strip, stacked notes, full-bleed code."
+        "value": "40rem"
       },
       {
-        "name": "margin",
-        "value": "max-width: 52rem",
-        "purpose": "Below this, sheet numbers move inline as mono prefixes."
+        "name": "pair",
+        "value": "60rem"
       }
-    ],
-    "grid": {
-      "unit": "1.5rem",
-      "major": "7.5rem",
-      "minorPosition": "calc(50% + 0.75rem) 0",
-      "majorPosition": "calc(50% + 3.75rem) 0",
-      "purpose": "Minor lines land on the 42rem column edges; a minor and a major line sit on the viewport centre."
-    },
-    "themes": {
-      "dark": "Opt-in only: applied by data-theme=\"dark\" from the Theme cell in the header strip (saved in localStorage, applied before first paint). Light is the default regardless of OS preference. Uses the lamp-* tokens role for role.",
-      "print": "Page colour, title-block rail, footer and skip link hidden."
-    }
+    ]
   },
   "components": [
     {
       "name": "Link",
       "kind": "custom",
       "refersTo": "link",
-      "description": "Blue text link with a thin 40% underline that firms up on hover.",
-      "html": "<p class=\"ds-p\">Read the <a class=\"ds-link\" href=\"#\">latest write-up</a> or the <a class=\"ds-link ds-out\" href=\"#\">repository <svg class=\"ds-arrow\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M3 9 9 3M4 3h5v5\"/></svg></a>. <span class=\"ds-soon\">LinkedIn · soon</span></p>",
-      "css": ".ds-p{font-family:var(--font-body,\"Atkinson Hyperlegible\",system-ui,sans-serif);font-size:1.0625rem;line-height:1.6;color:var(--ink,#1b1a17);background:var(--stock,#f7f4ee);padding:1rem}.ds-link{color:var(--blue,#1d4ed8);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.22em;text-decoration-color:color-mix(in oklab,var(--blue,#1d4ed8) 40%,transparent);transition:text-decoration-color 160ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-link:hover{text-decoration-color:currentColor}.ds-link:focus-visible{outline:2px solid var(--blue,#1d4ed8);outline-offset:2px}.ds-out{display:inline-flex;align-items:center;gap:0.3em}.ds-arrow{width:0.7em;height:0.7em;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:square}.ds-soon{color:var(--ink-faint,#6a655b)}"
+      "description": "Ink text with a hairline underline that turns orange on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">GitHub</a>",
+      "css": ".ds-link{color:var(--ink,#111110);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:var(--rule-strong,#8c8c84);transition:text-decoration-color 160ms cubic-bezier(.16,1,.3,1)}.ds-link:hover{text-decoration-color:var(--accent,#e5451c)}.ds-link:focus-visible{outline:2px solid var(--accent,#e5451c);outline-offset:3px}"
     },
     {
-      "name": "Title-Block Strip",
+      "name": "Header navigation",
       "kind": "nav",
-      "refersTo": "header-cell",
-      "description": "The header: one ruled strip of labelled cells, name first, current sheet washed blue.",
-      "html": "<nav class=\"ds-strip\"><a href=\"#\"><span class=\"ds-label\">Name</span><span>Full Name</span></a><a href=\"#\" aria-current=\"page\"><span class=\"ds-label\">02</span><span>Projects</span></a><a href=\"#\"><span class=\"ds-label\">03</span><span>Writing</span></a><a href=\"#\"><span class=\"ds-label\">04</span><span>Experience</span></a></nav>",
-      "css": ".ds-strip{display:grid;grid-template-columns:1fr repeat(3,auto);border:1px solid var(--rule-strong,#5c564c);background:var(--stock,#f7f4ee);font-family:var(--font-body,\"Atkinson Hyperlegible\",system-ui,sans-serif);font-size:1.0625rem}.ds-strip>*{display:flex;flex-direction:column;justify-content:center;gap:0.125rem;min-height:3rem;padding:0.25rem 1rem;border-left:1px solid var(--rule,#d9d2c5);color:var(--ink,#1b1a17);text-decoration:none;line-height:1.25;transition:background-color 160ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-strip>:first-child{border-left:0;font-weight:700}.ds-strip a:hover{background:var(--stock-deep,#efebe3)}.ds-strip a[aria-current=\"page\"]:not(:first-child){background:var(--blue-wash,#e9e5dc)}.ds-strip a[aria-current=\"page\"]:not(:first-child) .ds-label{color:var(--blue,#1d4ed8)}.ds-strip a:focus-visible{outline:2px solid var(--blue,#1d4ed8);outline-offset:-3px}.ds-label{font-family:var(--font-label,\"Barlow Condensed\",\"Arial Narrow\",sans-serif);font-weight:600;font-size:0.75rem;line-height:1rem;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink-faint,#6a655b)}"
+      "refersTo": "nav-link",
+      "description": "Page names; hover and current are set heavier, never recoloured.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Index</a><a href=\"#\">Projects</a><a href=\"#\">Experience</a></nav>",
+      "css": ".ds-nav{display:flex;gap:1.25rem;font-family:var(--font-bricolage),'Bricolage Grotesque',system-ui,sans-serif;font-size:1.0625rem}.ds-nav a{color:var(--ink,#111110);text-decoration:none;font-weight:400;transition:font-weight 200ms cubic-bezier(.16,1,.3,1)}.ds-nav a:hover{font-weight:600}.ds-nav a[aria-current=page]{font-weight:750}.ds-nav a:focus-visible{outline:2px solid var(--accent,#e5451c);outline-offset:3px}"
     },
     {
-      "name": "Section Head",
+      "name": "Section head",
       "kind": "custom",
       "refersTo": "section-head",
-      "description": "Condensed uppercase label over a strong rule, with an optional right-aligned link.",
-      "html": "<div class=\"ds-head\"><h2 class=\"ds-label\">Blogs</h2><a href=\"#\">All posts</a></div>",
-      "css": ".ds-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:0.625rem;border-bottom:1px solid var(--rule-strong,#5c564c);background:var(--stock,#f7f4ee);font-family:var(--font-body,\"Atkinson Hyperlegible\",system-ui,sans-serif)}.ds-head h2{margin:0}.ds-head a{font-size:0.9375rem;color:var(--blue,#1d4ed8);text-decoration-thickness:1px;text-underline-offset:0.22em;text-decoration-color:color-mix(in oklab,var(--blue,#1d4ed8) 40%,transparent);transition:text-decoration-color 160ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-head a:hover{text-decoration-color:currentColor}.ds-label{font-family:var(--font-label,\"Barlow Condensed\",\"Arial Narrow\",sans-serif);font-weight:600;font-size:0.75rem;line-height:1rem;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink-faint,#6a655b)}"
+      "description": "Mono label over an ink rule, with an optional link at the right.",
+      "html": "<div class=\"ds-head\"><h2>Projects</h2><a href=\"#\">All 10 projects</a></div>",
+      "css": ".ds-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:.625rem;border-bottom:1px solid var(--ink,#111110)}.ds-head h2{margin:0;font-family:var(--font-geist-mono),'Geist Mono',ui-monospace,monospace;font-size:.75rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink,#111110)}.ds-head a{font-size:.9375rem;color:var(--ink,#111110);text-underline-offset:.22em;text-decoration-color:var(--rule-strong,#8c8c84)}"
     },
     {
-      "name": "List Entry",
+      "name": "Sample entry",
       "kind": "custom",
-      "refersTo": "list-item",
-      "description": "The signature unit: hairline-separated entry with bold title, mono meta at right, and a sheet number hanging in the margin.",
-      "html": "<ol class=\"ds-list\"><li class=\"ds-item\"><h3 class=\"ds-title\"><span class=\"ds-n\">03.2</span><a href=\"#\">Entry title</a></h3><time class=\"ds-meta\">Mon 2026</time><p class=\"ds-body\">One or two sentences describing the entry in soft ink.</p></li><li class=\"ds-item ds-placeholder\"><h3 class=\"ds-title\"><span class=\"ds-n\">03.1</span>Placeholder entry</h3><span class=\"ds-meta\">----</span><p class=\"ds-body\">Unconfirmed content: dashed rule, faint text.</p></li></ol>",
-      "css": ".ds-list{list-style:none;margin:0;padding:1rem 1rem 1rem 5.5rem;background:var(--stock,#f7f4ee);font-family:var(--font-body,\"Atkinson Hyperlegible\",system-ui,sans-serif);color:var(--ink,#1b1a17);line-height:1.6}.ds-item{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.5rem;row-gap:0.25rem;padding:1rem 0;border-bottom:1px solid var(--rule,#d9d2c5)}.ds-title{margin:0;font-weight:700;font-size:1.0625rem}.ds-title a{color:var(--blue,#1d4ed8);text-decoration-thickness:1px;text-underline-offset:0.22em;text-decoration-color:color-mix(in oklab,var(--blue,#1d4ed8) 40%,transparent);transition:text-decoration-color 160ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-title a:hover{text-decoration-color:currentColor}.ds-title a:focus-visible{outline:2px solid var(--blue,#1d4ed8);outline-offset:2px}.ds-meta{grid-column:2;grid-row:1;white-space:nowrap;font-family:var(--font-mono,\"Atkinson Hyperlegible Mono\",ui-monospace,monospace);font-size:0.875rem;font-variant-numeric:tabular-nums;color:var(--ink-soft,#3d3a34)}.ds-body{grid-column:1/-1;margin:0;color:var(--ink-soft,#3d3a34);font-size:1rem;max-width:36em}.ds-n{position:absolute;left:-4.75rem;width:3.5rem;top:1.2rem;text-align:right;font-weight:400;font-family:var(--font-mono,\"Atkinson Hyperlegible Mono\",ui-monospace,monospace);font-size:0.875rem;font-variant-numeric:tabular-nums;color:var(--ink-faint,#6a655b)}.ds-placeholder{border-bottom-style:dashed}.ds-placeholder .ds-title,.ds-placeholder .ds-body{color:var(--ink-faint,#6a655b)}"
+      "refersTo": "sample-entry",
+      "description": "A project as a sample line: name, status and year, description, stack.",
+      "html": "<div class=\"ds-sample\"><h3><a href=\"#\">libra</a></h3><p class=\"ds-meta\"><span>Released</span><span>Nov 2026</span></p><p class=\"ds-desc\">A multi-tenant policy engine in Java: send an entity and an input, get allow or deny.</p><p class=\"ds-stack\">Java · Spring Boot · PostgreSQL</p></div>",
+      "css": ".ds-sample{display:grid;grid-template-columns:1fr auto;column-gap:2.25rem;row-gap:.5rem;padding:1.125rem 0;border-bottom:1px solid var(--rule,#d4d4cc);font-family:var(--font-bricolage),'Bricolage Grotesque',system-ui,sans-serif}.ds-sample h3{margin:0;font-size:1.5rem;font-weight:650;line-height:1.25;letter-spacing:-.015em}.ds-sample h3 a{color:var(--ink,#111110);text-underline-offset:.22em;text-decoration-thickness:1px;text-decoration-color:var(--rule-strong,#8c8c84)}.ds-sample h3 a:hover{text-decoration-color:var(--accent,#e5451c)}.ds-meta,.ds-stack{margin:0;font-family:var(--font-geist-mono),'Geist Mono',ui-monospace,monospace;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint,#66665f)}.ds-meta{grid-column:2;grid-row:1;display:flex;gap:1rem;padding-top:.4rem}.ds-desc{grid-column:1/-1;margin:0;color:var(--ink-soft,#3f3f3a)}.ds-stack{grid-column:1/-1}"
     },
     {
-      "name": "Decision Note",
-      "kind": "custom",
-      "description": "Two-column definition list hung off a strong left rule: label terms, soft-ink answers.",
-      "html": "<dl class=\"ds-note\"><dt class=\"ds-label\">Decision</dt><dd>The one choice that shaped the build.</dd><dt class=\"ds-label\">Trade-off</dt><dd>What that choice cost.</dd></dl>",
-      "css": ".ds-note{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0.25rem 1rem;margin:0;padding:0.25rem 0 0.25rem 1rem;border-left:1px solid var(--rule-strong,#5c564c);background:var(--stock,#f7f4ee);font-family:var(--font-body,\"Atkinson Hyperlegible\",system-ui,sans-serif);font-size:0.9375rem;line-height:1.5}.ds-note dt{padding-top:0.15rem}.ds-note dd{margin:0;color:var(--ink-soft,#3d3a34)}.ds-label{font-family:var(--font-label,\"Barlow Condensed\",\"Arial Narrow\",sans-serif);font-weight:600;font-size:0.75rem;line-height:1rem;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink-faint,#6a655b)}"
+      "name": "Theme switch",
+      "kind": "button",
+      "refersTo": "",
+      "description": "A mono label that flips between Light and Dark.",
+      "html": "<button class=\"ds-theme\" type=\"button\">Light</button>",
+      "css": ".ds-theme{padding:.25rem 0;border:0;background:none;cursor:pointer;font-family:var(--font-geist-mono),'Geist Mono',ui-monospace,monospace;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft,#3f3f3a)}.ds-theme:hover{color:var(--ink,#111110)}.ds-theme:focus-visible{outline:2px solid var(--accent,#e5451c);outline-offset:3px}"
     },
     {
-      "name": "Code Block",
+      "name": "Code block",
       "kind": "card",
       "refersTo": "code-block",
-      "description": "The one filled surface: deep stock with a hairline border and square corners.",
-      "html": "<pre class=\"ds-pre\"><code>const u = \"1.5rem\";\nconst column = \"42rem\";</code></pre><p class=\"ds-inline\">Inline <code>code</code> sits on the same deep stock.</p>",
-      "css": ".ds-pre{margin:0;padding:1rem 1.25rem;overflow-x:auto;background:var(--stock-deep,#efebe3);border:1px solid var(--rule,#d9d2c5);color:var(--ink,#1b1a17);font-family:var(--font-mono,\"Atkinson Hyperlegible Mono\",ui-monospace,monospace);font-size:0.875rem;line-height:1.6;tab-size:2}.ds-inline{font-family:var(--font-body,\"Atkinson Hyperlegible\",system-ui,sans-serif);font-size:1.125rem;line-height:1.75;color:var(--ink,#1b1a17)}.ds-inline code{font-family:var(--font-mono,\"Atkinson Hyperlegible Mono\",ui-monospace,monospace);font-size:0.875em;padding:0.05em 0.3em;background:var(--stock-deep,#efebe3);border:1px solid var(--rule,#d9d2c5)}"
-    },
-    {
-      "name": "Post Turn",
-      "kind": "nav",
-      "description": "Previous/next under a strong rule: label over underlined title, next aligned right.",
-      "html": "<nav class=\"ds-turn\"><a href=\"#\"><span class=\"ds-label\">Previous</span><span class=\"ds-t\">Older post title</span></a><a href=\"#\" class=\"ds-next\"><span class=\"ds-label\">Next</span><span class=\"ds-t\">Newer post title</span></a></nav>",
-      "css": ".ds-turn{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;padding-top:1rem;border-top:1px solid var(--rule-strong,#5c564c);background:var(--stock,#f7f4ee);font-family:var(--font-body,\"Atkinson Hyperlegible\",system-ui,sans-serif)}.ds-turn a{display:flex;flex-direction:column;gap:0.25rem;text-decoration:none;color:var(--blue,#1d4ed8)}.ds-turn a:focus-visible{outline:2px solid var(--blue,#1d4ed8);outline-offset:2px}.ds-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.22em;text-decoration-color:color-mix(in oklab,var(--blue,#1d4ed8) 40%,transparent);transition:text-decoration-color 160ms cubic-bezier(0.16, 1, 0.3, 1)}.ds-turn a:hover .ds-t{text-decoration-color:currentColor}.ds-next{grid-column:2;text-align:right}.ds-label{font-family:var(--font-label,\"Barlow Condensed\",\"Arial Narrow\",sans-serif);font-weight:600;font-size:0.75rem;line-height:1rem;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink-faint,#6a655b)}"
+      "description": "Deep paper, square, mono.",
+      "html": "<pre class=\"ds-code\">retry(idempotencyKey)</pre>",
+      "css": ".ds-code{margin:0;padding:1rem 1.25rem;background:var(--paper-2,#eaeae5);color:var(--ink,#111110);font-family:var(--font-geist-mono),'Geist Mono',ui-monospace,monospace;font-size:.875rem;line-height:1.6}"
     }
   ],
   "narrative": {
-    "northStar": "The Book Page",
-    "overview": "The site is the classic minimal engineer page (name, intro, links and plain lists) set on a sheet of warm book paper. The page is quiet on purpose so the words carry it: off-white stock, near-black ink, one clear blue for links with a thin underline, and hairline rules. Nothing sits behind the text. Every structural mark is a 1px line. A title-block rail beside the body says who this is and indexes the sheets.\n\nDensity is calm and editorial: generous vertical air measured in units, tight horizontal discipline. The memorable details are structural rather than decorative: the ruled title-block rail, the project schedule, and sheet numbers on every entry. Dark mode is the same book read by lamplight: warm charcoal stock and warm off-white ink. Print drops the rail and keeps the body.\n\nThe world deliberately refuses the showy frontend portfolio (hero, cards, motion) and the anonymous white template. It is plain on purpose, but it is set, not default.",
+    "northStar": "The Quiet Specimen",
+    "overview": "The site reads like a type specimen from a careful foundry: one good grotesk on flat paper, set at a few clear sizes, with tiny mono readouts doing the bookkeeping. The name opens the index plainly large, a two-field readout says the role and the company, and the work follows as calm sample lines. Hierarchy comes from size and weight alone. Colour barely appears.\n\nIt is deliberately quiet. A louder first version had the name filling the screen edge to edge, a live weight slider and a load animation. The owner rejected it as too fancy, so none of that is part of the system. The design should never read as a frontend showcase; visitors judge the engineering. It should not feel sterile either: the round cat avatar, the orange hairline under the Email link, and the specimen's even rhythm keep some warmth.",
     "keyCharacteristics": [
-      "One centred 42rem reading column; no multi-column layouts.",
-      "A flat, warm paper ground with nothing behind the text.",
-      "Structure by 1px rules only: square corners, no shadows, no filled panels except code.",
-      "Three voices of type: humanist sans for reading, condensed uppercase for labels, mono for numbers.",
-      "One accent (a clear blue) carried only by links, the current nav cell, focus and selection.",
-      "No signature motion; only colour and underline transitions."
+      "Flat paper ground in both themes, with nothing behind the words.",
+      "One grotesk (Bricolage Grotesque) for everything a visitor reads; Geist Mono only for small uppercase readouts.",
+      "Hierarchy by scale and weight; current and hover states are set heavier, never recoloured.",
+      "Hairline rules between entries and an ink rule under each section head; no cards, shadows or rounded panels.",
+      "Orange is a mark, never a field."
     ],
     "rules": [
       {
-        "name": "The One Ink Rule",
-        "body": "Blue is reserved for interaction (links, current location, focus, selection). Static text, rules and labels stay in the warm ink family.",
+        "name": "The Mark, Not Field Rule",
+        "body": "Orange appears only as a line, an outline, a selection or a short run of small text. If orange covers an area, it is wrong.",
         "section": "colors"
       },
       {
-        "name": "The Paper Is the Palette Rule",
-        "body": "Every neutral is a step of the same warm sheet or its ink. No pure white, no cool grey, no second hue.",
+        "name": "The Two Prints Rule",
+        "body": "Every colour role has a night counterpart, and dark is the same page printed in reverse, never a different mood.",
         "section": "colors"
       },
       {
-        "name": "The Nothing Behind the Words Rule",
-        "body": "The page ground is a flat colour. No grid, texture, pattern or image sits behind text."
-      },
-      {
-        "name": "The No Display Face Rule",
-        "body": "Titles are the body family at 700. There is no separate display typeface, and no type larger than 2rem.",
+        "name": "The Weight Is the State Rule",
+        "body": "Hover and current location are shown by setting text heavier (navigation 400 to 600 on hover, 750 when current), never by recolouring it.",
         "section": "typography"
       },
       {
-        "name": "The Numbers Are Mono Rule",
-        "body": "Any date, sheet number or count is set in the mono with tabular figures.",
+        "name": "The Mono Is a Readout Rule",
+        "body": "Mono appears only for small uppercase labels, numbers and code. It never sets a heading or a sentence.",
         "section": "typography"
       },
       {
-        "name": "The Whole-Unit Rule",
-        "body": "Every width, gap and figure dimension is a whole number of u.",
-        "section": "layout"
-      },
-      {
-        "name": "The Drawn Not Lifted Rule",
-        "body": "If something needs separation, rule it. Never lift it with a shadow, blur or overlay.",
+        "name": "The Ruled, Not Raised Rule",
+        "body": "If something needs separating, rule it. Never lift it.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** measure vertical spacing in units of 1.5rem (u, 2u, 3u, 5u).",
-      "**Do** keep every width, gap and figure dimension in whole u.",
-      "**Do** separate content with 1px rules: hairline between entries, strong under section heads and around the strip.",
-      "**Do** set every date, count and sheet number in the mono with tabular figures.",
-      "**Do** mark unconfirmed content with dashed rules and faint ink rather than hiding it.",
-      "**Do** give every new colour role a lamp counterpart in both dark-theme blocks.",
-      "**Do** keep motion to colour and underline transitions at 160ms on the ease-out curve."
+      "**Do** keep vertical spacing in units of 1.5rem and readable text at a 34–38em measure.",
+      "**Do** show hover and current states with weight.",
+      "**Do** keep orange to lines, outlines, selection and short runs of small text.",
+      "**Do** set dates, counts and stack lines in the mono label with tabular figures.",
+      "**Do** give every new colour role a night counterpart.",
+      "**Do** keep motion to underline-colour and weight transitions, 160–200ms on the ease-out curve."
     ],
     "donts": [
-      "**Don't** add rounded corners, shadows, or soft colour gradients. There are no gradients in the system, and nothing (grid, texture, pattern) behind the text.",
-      "**Don't** box list entries into cards or filled panels; filled backgrounds are limited to the header strip's states and code.",
-      "**Don't** introduce a display typeface or type larger than 2rem.",
-      "**Don't** use blue for anything that is not interactive or the current location.",
-      "**Don't** add entrance, scroll or hover motion beyond colour and underline transitions.",
-      "**Don't** put a label above a page or post title; labels name fields, sections and sheet positions, never introduce headlines."
+      "**Don't** add a live type control, entrance or scroll animation, or display type that fills the screen. The owner turned these down as too fancy.",
+      "**Don't** add shadows, gradients, cards or rounded panels; the avatar is the only round shape.",
+      "**Don't** fill an area with orange or recolour text to show state.",
+      "**Don't** use mono for headings or sentences.",
+      "**Don't** put a label above a page title; labels name sections and fields only."
     ]
   }
 }

@@ -10,7 +10,7 @@ export const site = {
   company: "Zeta",
   // The intro under "Hi, I'm Aneesh." Also used for search and link previews.
   statement:
-    "Backend engineer at Zeta, where I teach ledgers to agree with each other. Mostly Java, Go and Python, Kafka and Flink, and an unreasonable fondness for idempotency keys.",
+    "Backend engineer at Zeta, where I make sure you are who you say you are, then teach ledgers to agree about your money. Mostly Java, Go and Python, Kafka and Flink, and an unreasonable fondness for idempotency keys.",
   // GitHub avatar, saved locally so the site has no runtime dependency on GitHub.
   avatar: {
     src: "/avatar.jpg",
@@ -20,6 +20,9 @@ export const site = {
   github: "https://github.com/aneesh-aparajit",
   // Paste your LinkedIn profile URL to turn on the LinkedIn link.
   linkedin: "https://www.linkedin.com/in/aneesh-aparajit/" as string | null,
+  // Other profiles. Not shown on the site right now.
+  instagram: "https://www.instagram.com/aneeshaparajit/" as string | null,
+  twitter: "https://x.com/aneesh_aparajit" as string | null,
   // Set once the domain is decided; used for absolute links in metadata.
   url: null as string | null,
 };

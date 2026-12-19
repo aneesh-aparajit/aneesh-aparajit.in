@@ -1,25 +1,21 @@
 import type { Metadata, Viewport } from "next";
-import { Atkinson_Hyperlegible_Next, Atkinson_Hyperlegible_Mono, Barlow_Condensed } from "next/font/google";
-import { TitleBlock } from "@/components/title-block";
+import { Bricolage_Grotesque, Geist_Mono } from "next/font/google";
+import { SiteHeader } from "@/components/site-header";
 import { Footer } from "@/components/footer";
 import { site } from "@/lib/site";
 import { ThemeScript } from "@/components/theme-toggle";
 import "./globals.css";
 
-const atkinson = Atkinson_Hyperlegible_Next({
-  variable: "--font-atkinson",
+// One variable face for everything readable; optical size keeps headings crisp.
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
+  axes: ["opsz"],
 });
 
-const atkinsonMono = Atkinson_Hyperlegible_Mono({
-  variable: "--font-atkinson-mono",
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
   subsets: ["latin"],
-});
-
-const barlow = Barlow_Condensed({
-  variable: "--font-barlow",
-  subsets: ["latin"],
-  weight: ["600"],
 });
 
 export const metadata: Metadata = {
@@ -38,16 +34,12 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f7f4ee",
+  themeColor: "#f5f5f2",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${atkinson.variable} ${atkinsonMono.variable} ${barlow.variable}`}
-      suppressHydrationWarning
-    >
+    <html lang="en" className={`${bricolage.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <head>
         <ThemeScript />
       </head>
@@ -55,12 +47,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a className="skip" href="#main">
           Skip to content
         </a>
-        <div className="sheet">
-          <TitleBlock />
-          <div className="sheet-body">
-            <main id="main">{children}</main>
-            <Footer />
-          </div>
+        <div className="page">
+          <SiteHeader />
+          <main id="main">{children}</main>
+          <Footer />
         </div>
       </body>
     </html>

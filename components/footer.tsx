@@ -1,18 +1,11 @@
-"use client";
+import { site } from "@/lib/site";
 
-import { usePathname } from "next/navigation";
-import { site, sheets, pad, sheetFor } from "@/lib/site";
-
+// The colophon, as a type specimen would print it.
 export function Footer() {
-  const current = sheetFor(usePathname());
-
   return (
     <footer className="foot">
-      <span className="label">{site.name}</span>
-      <span className="label">
-        {/* A page that isn't on the pad gets its status code for a sheet number. */}
-        Sheet {current ? pad(current.n) : "404"} of {pad(sheets.length)}
-      </span>
+      <span>{site.name}</span>
+      <span>Set in Bricolage Grotesque and Geist Mono</span>
     </footer>
   );
 }

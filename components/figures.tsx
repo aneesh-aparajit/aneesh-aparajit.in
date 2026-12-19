@@ -559,7 +559,7 @@ export function ProjectFigure({ slug, n }: { slug: string; n: string }) {
         </svg>
       </div>
       <figcaption>
-        <span className="label">Fig. {n}</span>
+        <span className="fig-no">Pl. {n}</span>
         <span>{d.caption}</span>
       </figcaption>
     </figure>

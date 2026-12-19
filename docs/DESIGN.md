@@ -1,321 +1,301 @@
 ---
-name: Book Paper
-description: A drawing sheet on warm book paper, with a title-block rail beside the work and nothing behind the words.
+name: Quiet Specimen
+description: A personal site set like a calm type specimen, with flat paper, ink black, one grotesk, and orange only as a hairline mark.
 colors:
-  stock: "#f7f4ee"
-  stock-deep: "#efebe3"
-  rule: "#d9d2c5"
-  rule-strong: "#5c564c"
-  ink: "#1b1a17"
-  ink-soft: "#3d3a34"
-  ink-faint: "#6a655b"
-  blue: "#1d4ed8"
-  blue-wash: "#e9e5dc"
-  lamp-stock: "#161513"
-  lamp-stock-deep: "#1e1d1a"
-  lamp-rule: "#34312c"
-  lamp-rule-strong: "#8a8376"
-  lamp-ink: "#ece8e1"
-  lamp-ink-soft: "#cbc6bc"
-  lamp-ink-faint: "#9b958a"
-  lamp-blue: "#8fb0f5"
-  lamp-blue-wash: "#24221f"
+  paper: "#f5f5f2"
+  paper-deep: "#eaeae5"
+  rule: "#d4d4cc"
+  rule-strong: "#8c8c84"
+  ink: "#111110"
+  ink-soft: "#3f3f3a"
+  ink-faint: "#66665f"
+  mark: "#e5451c"
+  mark-ink: "#b5360f"
+  night-paper: "#121211"
+  night-paper-deep: "#1c1c1a"
+  night-rule: "#2f2f2c"
+  night-rule-strong: "#6f6f68"
+  night-ink: "#f0efe9"
+  night-ink-soft: "#c6c5bd"
+  night-ink-faint: "#94938b"
+  night-mark: "#ff6a3d"
+  night-mark-ink: "#ff8b65"
 typography:
   display:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "2rem"
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "clamp(2.5rem, 5.5vw, 4.25rem)"
     fontWeight: 700
-    lineHeight: "3rem"
-    letterSpacing: "-0.02em"
+    lineHeight: 1.05
+    letterSpacing: "-0.03em"
+    fontVariation: "'opsz' 96"
   headline:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "1.375rem"
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "clamp(2.25rem, 5vw, 3.5rem)"
     fontWeight: 700
-    lineHeight: 1.4
-    letterSpacing: "-0.01em"
+    lineHeight: 1.05
+    letterSpacing: "-0.03em"
+    fontVariation: "'opsz' 96"
+  headline-post:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 4.5vw, 3rem)"
+    fontWeight: 700
+    lineHeight: 1.05
+    letterSpacing: "-0.03em"
+  headline-prose:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "1.625rem"
+    fontWeight: 700
+    lineHeight: 1.25
+    letterSpacing: "-0.02em"
   title:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "1.0625rem"
-    fontWeight: 700
-    lineHeight: 1.6
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "1.5rem"
+    fontWeight: 650
+    lineHeight: 1.25
+    letterSpacing: "-0.015em"
+  title-sm:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 650
+    lineHeight: 1.3
+    letterSpacing: "-0.01em"
+  lede:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "1.1875rem"
+    fontWeight: 400
+    lineHeight: 1.55
+  lede-index:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "clamp(1.1875rem, 1.6vw, 1.375rem)"
+    fontWeight: 400
+    lineHeight: 1.5
   body:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
     fontSize: "1.0625rem"
     fontWeight: 400
     lineHeight: 1.6
   body-prose:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
     fontSize: "1.125rem"
     fontWeight: 400
     lineHeight: 1.75
-  label:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "0.75rem"
-    fontWeight: 600
-    lineHeight: "1rem"
-    letterSpacing: "0.09em"
-  mono:
-    fontFamily: "Atkinson Hyperlegible Mono, ui-monospace, monospace"
-    fontSize: "0.875rem"
-    fontWeight: 400
-    fontFeature: "tnum"
-  display-sm:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "1.75rem"
-    fontWeight: 700
-    lineHeight: "2.25rem"
-    letterSpacing: "-0.02em"
-  headline-sm:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
-    fontSize: "1.1875rem"
-    fontWeight: 700
   body-sm:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.6
   caption:
-    fontFamily: "Atkinson Hyperlegible Next, Atkinson Hyperlegible, system-ui, sans-serif"
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
     fontSize: "0.9375rem"
     fontWeight: 400
     lineHeight: 1.5
-  mono-sm:
-    fontFamily: "Atkinson Hyperlegible Mono, ui-monospace, monospace"
-    fontSize: "0.8125rem"
+  plate-text:
+    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
+    fontSize: "13px"
+    fontWeight: 650
+  plate-label:
+    fontFamily: "Geist Mono, ui-monospace, monospace"
+    fontSize: "10px"
     fontWeight: 400
+    letterSpacing: "0.06em"
+  label:
+    fontFamily: "Geist Mono, ui-monospace, monospace"
+    fontSize: "0.75rem"
+    fontWeight: 500
+    lineHeight: "1.1rem"
+    letterSpacing: "0.06em"
     fontFeature: "tnum"
+  code:
+    fontFamily: "Geist Mono, ui-monospace, monospace"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.6
 rounded:
   none: "0px"
+  avatar: "50%"
 spacing:
   hair: "0.25rem"
-  item: "1rem"
+  entry: "1.125rem"
   u: "1.5rem"
-  u2: "3rem"
-  u3: "4.5rem"
-  u5: "7.5rem"
+  section: "4.5rem"
+  gutter: "clamp(1.25rem, 4vw, 3rem)"
   column: "42rem"
-  rail: "19.5rem"
-  sheet: "87rem"
+  page: "78rem"
 components:
   link:
-    textColor: "{colors.blue}"
-  rail-cell:
-    backgroundColor: "{colors.stock}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    padding: "0 1.25rem"
-    height: "3rem"
-  rail-cell-hover:
-    backgroundColor: "{colors.stock-deep}"
-  rail-cell-current:
-    backgroundColor: "{colors.blue-wash}"
+  link-hover:
     textColor: "{colors.ink}"
-  list-item:
+  nav-link:
     textColor: "{colors.ink}"
-    padding: "1rem 0"
+    typography: "{typography.body}"
   section-head:
-    textColor: "{colors.ink-faint}"
+    textColor: "{colors.ink}"
     typography: "{typography.label}"
     padding: "0 0 0.625rem"
-  code-block:
-    backgroundColor: "{colors.stock-deep}"
+  sample-entry:
     textColor: "{colors.ink}"
-    typography: "{typography.mono}"
+    typography: "{typography.title}"
+    padding: "1.125rem 0"
+  list-entry:
+    textColor: "{colors.ink}"
+    typography: "{typography.title-sm}"
+    padding: "1.125rem 0"
+  avatar:
+    rounded: "{rounded.avatar}"
+    size: "2rem"
+  code-block:
+    backgroundColor: "{colors.paper-deep}"
+    textColor: "{colors.ink}"
+    typography: "{typography.code}"
     rounded: "{rounded.none}"
     padding: "1rem 1.25rem"
-  inline-code:
-    backgroundColor: "{colors.stock-deep}"
-    rounded: "{rounded.none}"
-    padding: "0.05em 0.3em"
   skip-link:
     backgroundColor: "{colors.ink}"
-    textColor: "{colors.stock}"
+    textColor: "{colors.paper}"
     padding: "0.25rem 0.75rem"
 ---
 
-# Design System: Book Paper
+# Design System: Quiet Specimen
 
 ## Overview
 
-**Creative North Star: "The Book Page"**
+**Creative North Star: "The Quiet Specimen"**
 
-The site is the classic minimal engineer page (name, intro, links and plain lists) set on a sheet of warm book paper. The page is quiet on purpose so the words carry it: off-white stock, near-black ink, one clear blue for links with a thin underline, and hairline rules. Nothing sits behind the text: no grid, texture or pattern. Every structural mark is a 1px line. The sheet is still laid out like a drawing: a title-block rail on the left says who this is and indexes the sheets, and the body on the right carries the work, with prose held to a 42rem measure.
+The site reads like a type specimen from a careful foundry: one good grotesk on flat paper, set at a few clear sizes, with tiny mono readouts doing the bookkeeping. The name opens the index plainly large, a two-field readout says the role and the company, and the work follows as calm sample lines. Hierarchy comes from size and weight alone. Colour barely appears.
 
-Density is calm and editorial: generous vertical air measured in units, tight horizontal discipline. The memorable details are structural rather than decorative. The title block is a ruled rail of labelled fields that stays beside the work as you scroll, projects are listed as a ruled schedule, and every entry carries a sheet number the way an engineer numbers pages. Dark mode is the same book read by lamplight: warm charcoal stock and warm off-white ink, never blue-black. Print drops the rail and keeps the body.
-
-The world deliberately refuses the showy frontend portfolio (hero, cards, motion) and the anonymous white template. It is plain on purpose, but it is set, not default.
+It is deliberately quiet. A louder first version had the name filling the screen edge to edge, a live weight slider and a load animation. The owner rejected it as too fancy, so none of that is part of the system. The design should never read as a frontend showcase; visitors judge the engineering. It should not feel sterile either: the round cat avatar, the orange hairline under the Email link, and the specimen's even rhythm keep some warmth.
 
 **Key Characteristics:**
-- A 13u title-block rail beside a 42u body; prose and project sheets keep a 42rem measure inside the body.
-- A flat, warm paper ground with nothing behind the text.
-- Structure by 1px rules only: square corners, no shadows, no filled panels except code.
-- Three voices of type: humanist sans for reading, condensed uppercase for labels, mono for numbers.
-- One accent (a clear blue) carried only by links, the current nav cell, focus and selection.
-- No signature motion; only colour and underline transitions.
+- Flat paper ground in both themes, with nothing behind the words.
+- One grotesk (Bricolage Grotesque) for everything a visitor reads; Geist Mono only for small uppercase readouts.
+- Hierarchy by scale and weight; current and hover states are set heavier, never recoloured.
+- Hairline rules between entries and an ink rule under each section head; no cards, shadows or rounded panels.
+- Orange is a mark, never a field.
 
 ## Colors
 
-Warm, low-chroma paper and near-black ink, with one clear blue for anything you can act on. Every text colour passes WCAG AA on every ground it sits on in both themes.
+A near-neutral paper and ink palette with one orange used in hairlines and small marks.
 
 ### Primary
-- **Link Blue** (blue): links, link underlines (at 40% mix), the current index cell's label, focus rings, and text selection. It is the only chromatic ink. 6.1:1 on stock (8.4:1 under the lamp).
-- **Current Wash** (blue-wash): the background of the current-page cell in the title-block rail, one warm step below deep stock. Nowhere else.
+- **Foundry Orange** (mark): link underlines on hover, the underline under the first link in a links row, focus outlines, text selection, list markers in prose, and the caret. Never a fill, never body text.
+- **Deep Foundry Orange** (mark-ink): the only text-weight orange. Used for plate numbers in figure captions, the "In progress" status, and an entry reached by its anchor link. It holds 4.5:1 on paper.
 
 ### Neutral
-- **Book Stock** (stock): the page and the title-block rail ground. Also the selection text colour and the browser theme colour. Flat: no grid, grain or image behind it.
-- **Deep Stock** (stock-deep): the one tonal step down: rail-cell hover, schedule row hover, code blocks and inline code.
-- **Hairline Rule** (rule): list-item and schedule-row separators, rail field dividers, footer rule, code borders, horizontal rules.
-- **Strong Rule** (rule-strong): the rail outline, avatar frame, section-head underlines, the post-turn rule, blockquote and decision-note left rules, list markers, figure boxes, and the scrollbar thumb.
-- **Ink** (ink): headings and body text. 15.9:1 on stock.
-- **Soft Ink** (ink-soft): ledes, item descriptions, blockquotes, mono metadata.
-- **Faint Ink** (ink-faint): labels, sheet numbers, place lines, "soon" placeholders and placeholder entries. Measured 5.3:1 on stock, 4.9:1 on deep stock, 4.6:1 on the current wash.
+- **Flat Paper** (paper): the page ground, browser theme colour, and the text colour of selected text.
+- **Deep Paper** (paper-deep): code blocks, inline code and the fill inside plates. The only filled surface.
+- **Hairline** (rule): the rule between list entries, the header's bottom rule, and the footer rule.
+- **Strong Hairline** (rule-strong): the resting underline of links and the scrollbar thumb.
+- **Ink** (ink): headings, body text, and the ink rule under section heads, readouts, plate captions and turns.
+- **Soft Ink** (ink-soft): descriptions, ledes and supporting copy.
+- **Faint Ink** (ink-faint): mono readouts, dates, stack lines and place names.
 
-### Lamp (dark theme)
-The `lamp-*` tokens are the same roles read by lamplight, applied only when `data-theme="dark"` is set on the root. Light is the default whatever the OS prefers; the Theme cell at the foot of the title-block rail switches modes, the choice is saved in localStorage, and a head script applies it before first paint. Roles map one to one: lamp-stock replaces stock, lamp-blue replaces blue, and so on. Never introduce a dark-only role. The lamp palette stays warm (charcoal, not blue-black) so the two themes read as one book.
+Dark theme reprints the same roles white on black with the `night-` values. Light is the default; the header switch flips to dark and remembers the choice.
 
 ### Named Rules
-**The One Ink Rule.** Blue is reserved for interaction (links, current location, focus, selection). Static text, rules and labels stay in the warm ink family.
+**The Mark, Not Field Rule.** Orange appears only as a line, an outline, a selection or a short run of small text. If orange covers an area, it is wrong.
 
-**The Paper Is the Palette Rule.** Every neutral is a step of the same warm sheet or its ink. No pure white, no cool grey, no second hue.
-
-**The Nothing Behind the Words Rule.** The page ground is a flat colour. No grid, texture, pattern or image sits behind text. Earlier grounds (a full drafting grid, a dot lattice, a polar plot) were dropped because they made reading harder.
+**The Two Prints Rule.** Every colour role has a night counterpart, and dark is the same page printed in reverse, never a different mood.
 
 ## Typography
 
-**Body Font:** Atkinson Hyperlegible Next (with Atkinson Hyperlegible, system-ui)
-**Label Font:** Barlow Condensed 600 (with Arial Narrow)
-**Mono Font:** Atkinson Hyperlegible Mono (with ui-monospace)
+**Display Font:** Bricolage Grotesque (with system-ui)
+**Body Font:** Bricolage Grotesque (with system-ui)
+**Label/Mono Font:** Geist Mono (with ui-monospace)
 
-**Character:** A legibility-first humanist sans carries everything readable; a condensed uppercase face does the job of lettering on a title block; a matching mono sets every date and number in tabular figures.
+**Character:** A grotesk with a little warmth in its curves, used at an optical size of 96 for headings so they stay crisp, paired with a plain mono kept small and uppercase for anything that reads like a measurement.
 
 ### Hierarchy
-- **Display** (700, 2rem on a 3rem line, -0.02em; 1.75rem on 2.25rem below 40rem): the page title and post title. Balanced wrapping. It is the largest type on the site.
-- **Headline** (700, 1.375rem, 1.4): h2 inside post prose.
-- **Title** (700, 1.0625rem): list-entry titles; prose h3 runs slightly larger (1.1875rem).
-- **Body** (400, 1.0625rem, 1.6): interface text; ledes cap at 34em, item descriptions at 36em.
-- **Body Prose** (400, 1.125rem, 1.75; 1.0625rem on phones): post bodies, with 1.25rem between blocks.
-- **Label** (Barlow Condensed 600, 0.75rem on a 1rem line, 0.09em, uppercase): section heads, rail field names, schedule column heads, footer, decision-note terms, previous/next markers, stack lines.
-- **Mono** (0.875rem, tabular figures): dates, years, sheet numbers, reading time, code.
+- **Display** (700, clamp 2.5–4.25rem, 1.05): the owner's name on the index, once.
+- **Headline** (700, clamp 2.25–3.5rem, 1.05): page titles on Projects, Experience, Blogs and the not-found page.
+- **Headline, post** (700, clamp 2–3rem, 1.05): post and project titles.
+- **Headline, prose** (700, 1.625rem, 1.25): section headings inside a post.
+- **Title** (650, 1.5rem, 1.25): project names in the sample list.
+- **Title, small** (650, 1.25rem, 1.3): organisations, award titles and post titles in list entries.
+- **Lede** (400, 1.1875rem, 1.55): page introductions, 34em measure. The index intro is the fluid **Lede, index** (1.1875–1.375rem, 1.5).
+- **Body** (400, 1.0625rem, 1.6): descriptions at a 38em measure.
+- **Body, prose** (400, 1.125rem, 1.75): post bodies.
+- **Body, small** (400, 1rem): readout values, and post bodies on phones.
+- **Caption** (400, 0.9375rem, 1.5): plate captions, decision notes, back links and section-head links.
+- **Plate text** (650, 13–14px) and **Plate label** (Geist Mono, 10px, uppercase): type inside a plate's SVG, set in pixels because the drawing has a fixed grid.
+- **Label** (Geist Mono 500, 0.75rem, 0.06em tracking, uppercase, tabular figures): section heads, readout terms, dates, status, stack, plate numbers, the theme switch and the footer.
 
 ### Named Rules
-**The No Display Face Rule.** Titles are the body family at 700. There is no separate display typeface, and no type larger than 2rem.
+**The Weight Is the State Rule.** Hover and current location are shown by setting text heavier (navigation 400 to 600 on hover, 750 when current), never by recolouring it.
 
-**The Numbers Are Mono Rule.** Any date, sheet number or count is set in the mono with tabular figures.
+**The Mono Is a Readout Rule.** Mono appears only for small uppercase labels, numbers and code. It never sets a heading or a sentence.
 
 ## Layout
 
-The spatial unit is **u = 1.5rem**. The page ground is flat stock. There is no background grid, but every width, gap and figure is still measured in whole u.
+One left-aligned axis on every page. The page is centred at up to 78rem with a fluid gutter (1.25–3rem). Readable text keeps a 34–38em measure even on wide screens; posts and project pages hold a 42rem column, which is also the plates' width. Vertical rhythm runs in units of 1.5rem: list entries have 1.125rem of padding, sections sit 4.5rem (3u) apart at every width, and more space always sits above a section head than below it.
 
-The sheet is 58u (87rem) of content plus 1u of padding each side, centred, with 2u top and 5u bottom. Inside it sit a 13u (19.5rem) title-block rail, a 3u gap and a 42u body. Every one of those widths is whole u. Below 90rem the sheet goes fluid.
-
-Inside the body, posts and project sheets keep the 42rem reading measure; lists and the schedule use the full body width, with descriptions capped at 36em. Every sheet starts level with the top of the rail. Vertical rhythm between blocks is counted in units: sections start 3u below what precedes them (2.5u on phones), post prose starts 2u below the head, prose h2 sits 2.5u down. Inside lists, entries use 1rem padding and 0.25rem row gaps.
-
-List entries are a two-column grid: title on the left, mono meta (date, year or figure) right-aligned on the same baseline row, and everything else spanning full width beneath. On the index sheet, Experience and Recognition sit side by side as a pair, 2u apart.
-
-Breakpoints:
-- **≥ 80rem:** the schedule shows its Stack column, and the index sheet's pair sits side by side.
-- **60–80rem:** the Stack column drops out and the pair stacks.
-- **≥ 60rem:** the rail is sticky 2u from the top (it scrolls inside itself if the window is shorter than it), and sheet numbers hang in the gap between rail and body, 4.75rem out from the body edge, right-aligned in a 3.5rem box (inline inside the pair, which has no margin to hang into).
-- **< 60rem:** the sheet becomes one 42rem column with 1.25rem padding; the rail sits on top and stops following the page; its index and theme cells become one strip of label-over-value cells; sheet numbers sit inline before titles at 0.8125rem; schedule rows become blocks (number, stamp and year on one row, then the project, then the stack).
-- **< 40rem:** titles drop to 1.75rem; decision notes stack; code blocks and figures bleed to the screen edges.
-
-Print removes the page colour, the rail, the footer and the skip link, leaving the body.
-
-### Named Rules
-**The Whole-Unit Rule.** Every width, gap and figure dimension is a whole number of u.
+The index pairs Experience and Recognition in two columns above 60rem and stacks them below. Under 40rem the header wraps its page links onto a second line, a sample entry's status and year move under its name, and term lists stack.
 
 ## Elevation & Depth
 
-The system is completely flat. There are no shadows anywhere. Depth is conveyed only by 1px rules of two weights (hairline and strong) and a single tonal step (deep stock) for hover and code. The flat stock is the paper; everything sits on it, nothing floats above it.
+Completely flat. There are no shadows, blurs or overlays anywhere. Separation comes from hairline rules, an ink rule under section heads, and deep paper as the only fill.
 
 ### Named Rules
-**The Drawn Not Lifted Rule.** If something needs separation, rule it. Never lift it with a shadow, blur or overlay.
+**The Ruled, Not Raised Rule.** If something needs separating, rule it. Never lift it.
 
 ## Shapes
 
-Every corner is square (0 radius). Lines are 1px, solid for structure and dashed for anything provisional (placeholder entries and empty states). List markers are squares in strong-rule slate blue. The one icon, a drawn arrow, uses square line caps at 1.6 stroke and rotates for direction (up-right for outbound links, rotated -135deg for the back link). The favicon and Apple touch icon are the owner's avatar, resized from the same image that heads the title-block rail.
+Every corner is square, with one exception: the owner's avatar in the header is a 2rem circle. Lines are 1px: hairline between entries, ink under section heads and captions, dashed for anything provisional (empty states). The one icon is a drawn up-right arrow with square caps at 1.6 stroke, rotated for the back link.
 
 ## Components
 
+### Header
+A slim row on every page, closed by a hairline.
+- **Left:** the round avatar and the owner's name, linking home (600 weight).
+- **Navigation:** page names in body type at 400; hover sets them at 600, the current page at 750.
+- **Theme switch:** a mono label reading "Light" or "Dark", soft ink, turning ink on hover.
+
 ### Links
-Thin, quiet, always identifiable.
-- **Default:** blue text with a 1px underline at 0.22em offset, underline coloured at 40% blue.
-- **Hover:** the underline goes to full colour (160ms, ease-out `cubic-bezier(0.16, 1, 0.3, 1)`). Colour does not change.
-- **Focus:** 2px solid blue outline at 2px offset (applies site-wide).
-- **Outbound with arrow:** inline-flex with a 0.3em gap before the drawn arrow.
-- **Pending:** a link not yet available renders as faint-ink text ending in "· soon", not as a disabled link.
+- **Default:** ink text, 1px underline at 0.22em offset in strong hairline.
+- **Hover:** the underline turns orange (160ms ease-out). The text colour does not change.
+- **Focus:** a 2px orange outline at 3px offset, site-wide.
+- **Links row:** 600 weight; the first link (Email) carries an orange underline at rest so the main action is plain. Unavailable links read "· soon" in faint ink.
 
-### Title-Block Rail
-The title block of the drawing, set down the left side of every sheet in place of a top header.
-- **Structure:** a 1px strong-rule outline on stock, in four fields divided by hairline rules: who (avatar and name, then the statement in soft ink at 0.9375rem), facts (a label/value list: Role, At, Write, Code, Profile), the sheet index, and the theme cell.
-- **Name:** bold 1.5rem. On the index sheet it is the page's h1; on every other sheet it is a plain line linking home, and the sheet's own title is the h1.
-- **Index cells:** one row each, a two-digit sheet-number label in a 2u column beside the sheet name, minimum height 2u. Index itself is listed as sheet 01.
-- **Theme cell:** the last row, label left and value right.
-- **Hover:** deep stock background (160ms). **Current page:** blue-wash background and blue label. **Focus:** the outline is pulled inside the cell (-3px offset).
-- **Phones:** the rail sits on top. Inner sheets keep only avatar and name; the index sheet also keeps the statement and the contact links (Role and At drop, since the statement says them). Index and theme cells become one strip of equal cells, label over value.
-
-### Avatar
-The owner's avatar heads the rail on every sheet, framed like a print tipped into a book: 3u square with 0.1875rem of paper inside a 1px strong rule and square corners (3rem on phones). It is marked decorative because the name sits beside it. It is the only raster on the site; nothing else gets an image, a frame or a shadow. Project figures are line drawings, not images (see Project Figure).
+### Readout
+Under the name on the index: two term-and-value pairs (Role, At), terms in the mono label, values in body type.
 
 ### Section Head
-A label over a strong rule: Barlow label on the left, an optional "all" link (0.9375rem) aligned on the right baseline, 0.625rem gap to the rule.
+The section's name in the mono label, set in ink, with an optional link at the right ("All 10 projects"), over a 1px ink rule.
 
-### Project Schedule (signature)
-Projects are listed as a ruled table, like the schedule on a drawing: columns No., Project, Status, Stack and Year under label-face column heads and a hairline. Each row holds the sheet number in faint mono; the project name in bold blue linking to its sheet, with its description beneath (the tagline on the index sheet; the summary, source links and any decision note on the Projects sheet); the status stamp; the stack as a label line; and the year in mono, right-aligned. Rows are divided by hairlines and take a faint deep-stock wash on hover. On the Projects sheet each row is an anchor target.
+### Sample Entry (signature)
+How projects are listed, on the index and the Projects page. The project name in the Title style, linking to its page with a hairline underline that turns orange on hover; status and year as a mono readout at the right; the description below in soft ink; the stack as a faint mono line. On the Projects page each entry adds source links, the decision note, and an anchor target. Entries are divided by hairlines.
+
+### Status
+A mono label with four states and no badges: Released, Complete and Study in faint ink; In progress in deep orange, the only state that is still changing.
 
 ### List Entry
-The repeated unit for posts, experience and recognition entries.
-- **Shape:** no box; a hairline rule below each entry, 1rem vertical padding.
-- **Content:** bold title (with link in blue when it leads somewhere), mono meta at top right, soft-ink description below.
-- **Sheet number:** a mono number in the form page.index hangs in the gap beside the rail (see Layout).
-- **Variants:** post entry (title, date, summary); recognition entry (title, with a year or figure as the meta only when the fact states one, then one line of detail); experience/education entry (organisation with date range; role or degree with place in faint ink, set as one full-width row; then an optional summary sentence on the Experience page, or a one-line tagline in compact lists).
-- **Placeholder:** dashed bottom rule and faint ink text, so unconfirmed content is visibly provisional.
+Roles, education, posts and awards: a small-title line with a mono meta at the right (dates, a year or a figure), an optional subline (role and place), then a soft-ink description. Hairline below.
 
-### Status Stamp
-Project schedule rows carry a stamp in their Status column (and project sheets in their meta row), like the issue status on a drawing: a Barlow label inside a 1px rule with 0 0.375rem padding and square corners. There are four states and none of them is negative: **In progress** (commits still landing) has a dashed strong rule and soft-ink text, following the dashed-means-provisional rule; **Released** (published for others to install) has a solid strong rule and soft-ink text; **Complete** and **Study** (built to learn) have a hairline rule and faint-ink text. Stamps never take blue. Statuses come from the repository history, never from guesswork.
+### Plate
+A project's schematic, drawn as inline SVG in the page's own inks at the 42rem column width: boxes in ink with no fill, wires and open arrowheads in faint ink, deep paper as the only fill, dashed boxes for designed-but-unbuilt parts. The caption sits under an ink rule, with "Pl. 01" in deep orange beside a soft-ink sentence. On phones the drawing keeps a 34rem minimum and scrolls sideways.
 
-### Project Sheet
-Each project has its own sheet at `/projects/<slug>`, reached from the project's title in any list. It follows the post layout: back link, title, a meta row (status stamp, year, sheet number), the tagline as lede, the project figure, the summary in prose, then a Specification section (a grouped term list of status with its meaning, stack and source links, plus the decision note when there is one) and a Previous/Next turn through the projects.
+### Decision Note and Term Lists
+Two-column lists with mono label terms and soft-ink answers; they stack on phones.
 
-### Project Figure
-The one visual on a project sheet: a schematic of how the project works, drawn as inline SVG in the page's own inks, like a figure in a technical book.
-- **Grid:** drawn in units of u and exactly 28u (the 42rem column) wide, matching the column. Lines are offset half a pixel and use non-scaling strokes, so every line stays 1px.
-- **Marks:** boxes in strong rule with no fill; wires and open chevron arrowheads in faint ink; deep stock is the only fill (tokens, table header cells, a chosen value). Dashed boxes are designed but not built, and a cross marks something the design refuses.
-- **Type:** box titles in the body face at 700, sublabels and annotations in the label face, numbers in the mono.
-- **Caption:** a hairline rule, then "Fig. NN.N" as a label beside a soft-ink sentence; it stacks on phones.
-- **Phones:** the drawing keeps a 34rem minimum width and scrolls sideways, bled to the screen edges like code blocks.
-- **Honesty:** a figure draws only what the project's summary states. No invented numbers, sample data or components.
-
-### Decision Note
-A two-column definition list hung off a 1px strong left rule: label terms on the left, soft-ink answers on the right, 0.9375rem at 1.5 line height. Stacks to one column on phones.
-
-### Grouped Term List
-A two-column definition list with label terms and soft-ink descriptions, closed by a hairline rule.
-
-### Prose
-Post body: square bullets and decimal numbers with strong-rule markers; blockquotes as a 1u indent behind a strong left rule in soft ink; inline code on deep stock with a hairline border; code blocks on deep stock with a hairline border and 1rem by 1.25rem padding, full bleed on phones; horizontal rules as hairlines with 2u of space.
-
-### Post Turn
-Previous/next navigation under a strong rule: two columns, each a label over an underlined title; "next" sits right-aligned in the second column.
+### Turn
+Previous and next under an ink rule: a mono direction label over the title at 1.25rem and 600 weight, which sets heavier on hover.
 
 ### Footer
-A hairline rule, then two labels: the name on the left, "Sheet NN of NN" on the right.
+A hairline, then two mono labels: the owner's name, and the colophon "Set in Bricolage Grotesque and Geist Mono".
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** measure vertical spacing in units of 1.5rem (u, 2u, 3u, 5u).
-- **Do** keep every width, gap and figure dimension in whole u.
-- **Do** separate content with 1px rules: hairline between entries, strong under section heads and around the rail.
-- **Do** set every date, count and sheet number in the mono with tabular figures.
-- **Do** mark unconfirmed content with dashed rules and faint ink rather than hiding it.
-- **Do** give every new colour role a lamp counterpart in both dark-theme blocks.
-- **Do** keep motion to colour and underline transitions at 160ms on the ease-out curve.
+- **Do** keep vertical spacing in units of 1.5rem and readable text at a 34–38em measure.
+- **Do** show hover and current states with weight.
+- **Do** keep orange to lines, outlines, selection and short runs of small text.
+- **Do** set dates, counts and stack lines in the mono label with tabular figures.
+- **Do** give every new colour role a night counterpart.
+- **Do** keep motion to underline-colour and weight transitions, 160–200ms on the ease-out curve.
 
 ### Don't:
-- **Don't** add rounded corners, shadows, or soft colour gradients. There are no gradients in the system, and nothing (grid, texture, pattern) behind the text.
-- **Don't** box list entries into cards or filled panels; filled backgrounds are limited to the rail's cell states, schedule row hover and code.
-- **Don't** introduce a display typeface or type larger than 2rem.
-- **Don't** use blue for anything that is not interactive or the current location.
-- **Don't** add entrance, scroll or hover motion beyond colour and underline transitions.
-- **Don't** put a label above a page or post title; labels name fields, sections and sheet positions, never introduce headlines.
+- **Don't** add a live type control, entrance or scroll animation, or display type that fills the screen. The owner turned these down as too fancy.
+- **Don't** add shadows, gradients, cards or rounded panels; the avatar is the only round shape.
+- **Don't** fill an area with orange or recolour text to show state.
+- **Don't** use mono for headings or sentences.
+- **Don't** put a label above a page title; labels name sections and fields only.

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Links } from "@/components/links";
 import { SectionHead, CvList, AchievementList } from "@/components/lists";
-import { site, sheetNo } from "@/lib/site";
+import { site } from "@/lib/site";
 import { experience, education, skills, achievements } from "@/lib/resume";
 
 export const metadata: Metadata = {
@@ -15,14 +15,14 @@ export default function Experience() {
       <section className="intro">
         <h1 className="title">Experience</h1>
         <p className="lede">
-          Where I have been and what I built there. Mostly backend, sometimes a search index, occasionally a model, always a retry policy.
+          Where I have been and what I built there: asking strangers for their PAN with a straight face, persuading two ledgers to agree, collecting signatures without a single pen, and finding the logo that looks suspiciously like yours. Always with a retry policy.
         </p>
         <Links />
       </section>
 
       <section className="section" aria-label="Roles">
         <SectionHead title="Roles" />
-        <CvList items={experience} prefix={sheetNo("/experience")} />
+        <CvList items={experience} />
       </section>
 
       <section className="section" aria-label="Skills">
@@ -30,7 +30,7 @@ export default function Experience() {
         <dl className="skills">
           {skills.map((s) => (
             <div key={s.group} style={{ display: "contents" }}>
-              <dt className="label">{s.group}</dt>
+              <dt>{s.group}</dt>
               <dd>{s.items}</dd>
             </div>
           ))}
@@ -39,7 +39,7 @@ export default function Experience() {
 
       <section className="section" aria-label="Education">
         <SectionHead title="Education" />
-        <CvList items={education} prefix={sheetNo("/experience")} start={experience.length} />
+        <CvList items={education} />
       </section>
 
       <section className="section" aria-label="Achievements">
