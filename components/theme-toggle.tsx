@@ -28,7 +28,7 @@ function subscribe(onChange: () => void) {
   return () => observer.disconnect();
 }
 
-// A title-block cell that flips the page between daylight and lamplight.
+// Flips the specimen between black on paper and white on black.
 export function ThemeToggle() {
   const theme = useSyncExternalStore(subscribe, read, () => "light" as Theme);
   const next: Theme = theme === "dark" ? "light" : "dark";
@@ -43,9 +43,8 @@ export function ThemeToggle() {
   }
 
   return (
-    <button type="button" onClick={toggle} aria-label={`Switch to ${next} theme`}>
-      <span className="label">Theme</span>
-      <span>{theme === "dark" ? "Dark" : "Light"}</span>
+    <button type="button" className="head-theme" onClick={toggle} aria-label={`Switch to ${next} theme`}>
+      {theme === "dark" ? "Dark" : "Light"}
     </button>
   );
 }

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { flags } from "@/lib/flags";
-import { sheetNo } from "@/lib/site";
 import Link from "next/link";
 import { Arrow } from "@/components/arrow";
 import { getPost, getPosts, getPostSlugs, formatDate } from "@/lib/posts";
@@ -41,13 +40,8 @@ export default async function PostPage({ params }: PageProps<"/blogs/[slug]">) {
         </Link>
         <h1 className="title">{post.title}</h1>
         <p className="post-meta">
-          <time className="mono" dateTime={post.date}>
-            {formatDate(post.date)}
-          </time>
-          <span className="mono">
-            Sheet {sheetNo("/blogs")}.{posts.length - i}
-          </span>
-          <span className="mono">{post.minutes} min read</span>
+          <time dateTime={post.date}>{formatDate(post.date)}</time>
+          <span>{post.minutes} min read</span>
         </p>
       </header>
 
@@ -59,13 +53,13 @@ export default async function PostPage({ params }: PageProps<"/blogs/[slug]">) {
         <nav className="turn" aria-label="More posts">
           {older && (
             <Link href={`/blogs/${older.slug}`}>
-              <span className="label">Previous</span>
+              <span className="turn-dir">Previous</span>
               <span>{older.title}</span>
             </Link>
           )}
           {newer && (
             <Link href={`/blogs/${newer.slug}`} className="next">
-              <span className="label">Next</span>
+              <span className="turn-dir">Next</span>
               <span>{newer.title}</span>
             </Link>
           )}

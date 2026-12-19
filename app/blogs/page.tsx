@@ -22,7 +22,7 @@ export default async function Blogs() {
 
       <section className="section" aria-label="Posts">
         <SectionHead title="All posts" />
-        <PostList posts={posts} total={posts.length} />
+        <PostList posts={posts} />
       </section>
     </>
   );

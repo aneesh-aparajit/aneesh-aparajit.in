@@ -13,35 +13,22 @@ The whole site, built in one visual world. The home page is **Persuade**, but qu
 
 ## Audience, job, action
 
-- Recruiters skim for 30 seconds. They should leave with "backend engineer, SDE 2 at Directi" and email, or open the resume.
+- Recruiters skim for 30 seconds. They should leave with "backend engineer, Software Engineer II at Zeta" and email, or open the resume.
 - Engineers arrive on a post, read it, then look at what else exists.
 - Proof is real repos and posts. Until the owner supplies them, content is clearly marked as placeholder. Employers, metrics and dates are never invented.
 - The owner is primarily a backend engineer. The design must stay plain and functional, so that no visitor reads it as a frontend showcase.
 
 ## Direction contract
 
-THESIS: The classic minimal engineer site (one reading column of name, intro, links and plain lists), drawn on an engineering computation pad. It refuses both the showy frontend portfolio (hero, cards, motion) and the anonymous white template.
+THESIS: A quiet type specimen of its owner: the name set plainly large in one good grotesk, the work set as calm sample lines beneath. It refuses the drawing-sheet rail, the dark terminal portfolio, and the white template with a centred headline over cards; it also refuses showiness (the owner rejected the loud first build as too fancy).
 
-OWN-WORLD:
-- A pale blue-grey computation-pad sheet with a faint full-bleed 1.5rem grid (major lines every 5 units). Ink is graphite; links are blue-black, with a thin underline.
-- The header is one ruled title-block strip of labelled cells (NAME / 02 Projects / 03 Blogs / 04 Experience, then a Theme cell; sheet numbers close up when blogs are turned off).
-- Section headings are small condensed uppercase labels over a ruled line.
-- Lists are separated by hairlines.
-- Dates and sheet numbers are in Atkinson Mono. Sheet numbers hang in the left margin outside the column.
-- There are no cards, shadows, gradients, rounded corners or display type.
-- Dark mode is the same pad under a desk lamp: deep blue-black with a dim grid. Light is the default; a Theme cell at the end of the header strip switches to dark and remembers the choice.
+OWN-WORLD: Flat near-neutral paper (#f5f5f2) and ink black; one orange used only as a hairline mark (link underlines, focus, plate numbers, in-progress status). Bricolage Grotesque for everything readable; Geist Mono, tiny and uppercase, for readouts, dates, status and stack. Hierarchy by scale and weight. Current and hover states are set heavier, never in a new colour. Hairline rules, square corners, no shadows, no cards, no motion beyond underline and weight transitions. Dark is the same page printed white on black.
 
-STORY: Visitors learn who this is and that he is backend-first, see real writing and projects in plain lists, then email, open GitHub or the resume, or read a post.
+STORY: A visitor reads the name, the role and company in the readout, then the one-paragraph intro and the links; projects follow as sample lines; recruiters find Email at once, engineers open a project or post.
 
-FIRST VIEWPORT:
-- A centred column about 42rem wide holds the ruled header strip, then "Hi, I'm Aneesh." at about 2rem.
-- Below that is a one-sentence intro stating "backend engineer, SDE 2 at Directi", then an inline links row: Email, GitHub and LinkedIn, with pending ones shown as "soon".
-- The Blogs list begins at the fold when blogs are enabled; otherwise Projects does.
-- There is no signature motion. The memorable thing is the paper itself plus the margin sheet numbers. Motion is limited to link and hover colour.
+FIRST VIEWPORT: A slim header (round avatar, name, page links, theme). Below, the name at about 4rem, a mono Role / At readout, the intro at about 1.25rem, and the links row with Email first. The Projects list starts near the fold.
 
-FORM:
-- User-steered merge after a preview round. The structure comes from the category standard, and the material from the assigned Computation Pad direction (position 3 of 7).
-- Seed key: 43e2700a.
+FORM: Variable-font specimen (dealt challenger, bolder register re-roll 1, chosen by the user), then toned down at the user's request: the weight slider, load sweep, edge-to-edge name and orange surname were removed. Seed key: c8a6a9d7. Kept raises: plates numbered Pl. NN; current and hover by weight; one left axis for every page.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 

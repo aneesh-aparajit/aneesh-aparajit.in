@@ -14,10 +14,10 @@ export const experience: CvItem[] = [
     org: "Zeta",
     when: "Jul 2026 – Present",
     title: "Software Engineer II",
-    tagline: "Payment authorization between our ledger and a partner bank's, wallet issuance, and streaming reconciliation on Flink.",
+    tagline: "PayZapp onboarding, KYC and issuance end to end, onboarding in a new showroom zone, and payment authorization and reconciliation on Flink.",
     place: "Bengaluru",
     summary:
-      "Co-designed the authorization gateway for savings-account bill payments, bridging our ledger and a partner bank's, and built idempotent reconciliation and regulatory reporting pipelines on Apache Flink with Camunda workflows.",
+      "Owned PayZapp onboarding, KYC and issuance end to end, and set up onboarding, its related microservices and their OIDC clients in a new showroom zone, replicated from UAT. Onboarded a service that runs curl requests in a sandbox, and prototyped federated bots to cut down on creating super users. Also co-designed the authorization gateway for savings-account bill payments, bridging our ledger and a partner bank's, and built idempotent reconciliation and regulatory reporting pipelines on Apache Flink with Camunda workflows.",
   },
   {
     org: "Zeta",
